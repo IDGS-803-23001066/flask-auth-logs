@@ -1,0 +1,11 @@
+Flask
+Flask-Security-Too
+Flask-SQLAlchemy
+Flask-Mail
+Flask-Bcrypt
+flask-marshmallow
+marshmallow
+marshmallow-sqlalchemy
+email-validator
+mysqlclient
+flask

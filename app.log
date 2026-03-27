@@ -1,0 +1,174 @@
+2026-03-26 19:22:25,850 - INFO - Inicio de la aplicación
+2026-03-26 19:22:25,858 - DEBUG - registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-03-26 19:22:25,862 - DEBUG - registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'>
+2026-03-26 19:22:25,872 - DEBUG - registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'>
+2026-03-26 19:22:25,876 - DEBUG - registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'>
+2026-03-26 19:22:25,876 - DEBUG - registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'>
+2026-03-26 19:22:25,879 - DEBUG - registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'>
+2026-03-26 19:22:25,880 - DEBUG - registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'>
+2026-03-26 19:22:25,882 - DEBUG - registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'>
+2026-03-26 19:22:25,889 - DEBUG - registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'>
+2026-03-26 19:22:26,205 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-26 19:22:26,205 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 19:22:26,210 - INFO -  * Restarting with stat
+2026-03-26 19:22:27,842 - INFO - Inicio de la aplicación
+2026-03-26 19:22:27,854 - DEBUG - registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-03-26 19:22:27,862 - DEBUG - registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'>
+2026-03-26 19:22:27,876 - DEBUG - registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'>
+2026-03-26 19:22:27,879 - DEBUG - registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'>
+2026-03-26 19:22:27,880 - DEBUG - registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'>
+2026-03-26 19:22:27,883 - DEBUG - registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'>
+2026-03-26 19:22:27,883 - DEBUG - registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'>
+2026-03-26 19:22:27,886 - DEBUG - registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'>
+2026-03-26 19:22:27,892 - DEBUG - registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'>
+2026-03-26 19:22:28,106 - WARNING -  * Debugger is active!
+2026-03-26 19:22:28,113 - INFO -  * Debugger PIN: 440-841-802
+2026-03-26 19:22:42,337 - INFO - 127.0.0.1 - - [26/Mar/2026 19:22:42] "GET / HTTP/1.1" 200 -
+2026-03-26 19:22:57,835 - INFO - 127.0.0.1 - - [26/Mar/2026 19:22:57] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 19:26:25,322 - INFO - 127.0.0.1 - - [26/Mar/2026 19:26:25] "GET / HTTP/1.1" 200 -
+2026-03-26 19:26:25,570 - INFO - 127.0.0.1 - - [26/Mar/2026 19:26:25] "GET / HTTP/1.1" 200 -
+2026-03-26 19:26:37,516 - INFO - 127.0.0.1 - - [26/Mar/2026 19:26:37] "GET / HTTP/1.1" 200 -
+2026-03-26 19:26:39,117 - INFO - 127.0.0.1 - - [26/Mar/2026 19:26:39] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 19:26:40,815 - INFO - 127.0.0.1 - - [26/Mar/2026 19:26:40] "GET /security/register HTTP/1.1" 200 -
+2026-03-26 19:27:40,842 - INFO - 127.0.0.1 - - [26/Mar/2026 19:27:40] "GET /security/register HTTP/1.1" 200 -
+2026-03-26 19:27:40,849 - INFO - 127.0.0.1 - - [26/Mar/2026 19:27:40] "GET /security/register HTTP/1.1" 200 -
+2026-03-26 19:27:42,951 - INFO - 127.0.0.1 - - [26/Mar/2026 19:27:42] "GET / HTTP/1.1" 200 -
+2026-03-26 19:27:45,079 - INFO - 127.0.0.1 - - [26/Mar/2026 19:27:45] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 19:29:59,911 - INFO - Login exitoso - ID: 2, Email: admin@example.com
+2026-03-26 19:29:59,915 - INFO - 127.0.0.1 - - [26/Mar/2026 19:29:59] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 19:29:59,961 - INFO - 127.0.0.1 - - [26/Mar/2026 19:29:59] "GET /profile HTTP/1.1" 200 -
+2026-03-26 19:32:39,082 - INFO - 127.0.0.1 - - [26/Mar/2026 19:32:39] "GET / HTTP/1.1" 200 -
+2026-03-26 19:32:40,772 - INFO - 127.0.0.1 - - [26/Mar/2026 19:32:40] "GET /profile HTTP/1.1" 200 -
+2026-03-26 19:32:41,726 - INFO - Logout - Usuario: admin@example.com
+2026-03-26 19:32:41,733 - INFO - 127.0.0.1 - - [26/Mar/2026 19:32:41] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-26 19:32:41,741 - INFO - 127.0.0.1 - - [26/Mar/2026 19:32:41] "GET / HTTP/1.1" 200 -
+2026-03-26 19:32:43,323 - INFO - 127.0.0.1 - - [26/Mar/2026 19:32:43] "GET /security/register HTTP/1.1" 200 -
+2026-03-26 19:33:27,479 - INFO - Nuevo usuario registrado - ID: 3, Email: Gilberto@gmail.com
+2026-03-26 19:33:27,481 - INFO - 127.0.0.1 - - [26/Mar/2026 19:33:27] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-26 19:33:27,487 - INFO - 127.0.0.1 - - [26/Mar/2026 19:33:27] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 19:33:42,282 - INFO - Login exitoso - ID: 3, Email: Gilberto@gmail.com
+2026-03-26 19:33:42,283 - INFO - 127.0.0.1 - - [26/Mar/2026 19:33:42] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 19:33:42,291 - ERROR - Error en la aplicación: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-03-26 19:33:42,293 - INFO - 127.0.0.1 - - [26/Mar/2026 19:33:42] "[35m[1mGET /profile HTTP/1.1[0m" 500 -
+2026-03-26 19:35:20,522 - INFO - Login exitoso - ID: 3, Email: Gilberto@gmail.com
+2026-03-26 19:35:20,524 - INFO - 127.0.0.1 - - [26/Mar/2026 19:35:20] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 19:35:20,533 - ERROR - Error en la aplicación: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-03-26 19:35:20,534 - INFO - 127.0.0.1 - - [26/Mar/2026 19:35:20] "[35m[1mGET /profile HTTP/1.1[0m" 500 -
+2026-03-26 19:36:11,705 - INFO - 127.0.0.1 - - [26/Mar/2026 19:36:11] "GET / HTTP/1.1" 200 -
+2026-03-26 19:36:52,639 - INFO - Logout - Usuario: Gilberto@gmail.com
+2026-03-26 19:36:52,643 - INFO - 127.0.0.1 - - [26/Mar/2026 19:36:52] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-26 19:36:52,651 - INFO - 127.0.0.1 - - [26/Mar/2026 19:36:52] "GET / HTTP/1.1" 200 -
+2026-03-26 19:36:54,336 - INFO - 127.0.0.1 - - [26/Mar/2026 19:36:54] "GET / HTTP/1.1" 200 -
+2026-03-26 19:36:55,208 - INFO - 127.0.0.1 - - [26/Mar/2026 19:36:55] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 19:37:56,651 - INFO - 127.0.0.1 - - [26/Mar/2026 19:37:56] "GET /security/register HTTP/1.1" 200 -
+2026-03-26 19:38:26,733 - INFO - Nuevo usuario registrado - ID: 4, Email: angel@email.com
+2026-03-26 19:38:26,735 - INFO - 127.0.0.1 - - [26/Mar/2026 19:38:26] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-26 19:38:26,742 - INFO - 127.0.0.1 - - [26/Mar/2026 19:38:26] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 19:38:37,816 - INFO - Login exitoso - ID: 4, Email: angel@email.com
+2026-03-26 19:38:37,817 - INFO - 127.0.0.1 - - [26/Mar/2026 19:38:37] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 19:38:37,827 - ERROR - Error en la aplicación: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-03-26 19:38:37,828 - INFO - 127.0.0.1 - - [26/Mar/2026 19:38:37] "[35m[1mGET /profile HTTP/1.1[0m" 500 -
+2026-03-26 19:54:56,313 - INFO -  * Detected change in 'C:\\Seguridad\\flask_auth_app\\project\\__init__.py', reloading
+2026-03-26 19:54:56,481 - INFO -  * Restarting with stat
+2026-03-26 19:54:58,158 - INFO - Inicio de la aplicación
+2026-03-26 19:54:58,298 - WARNING -  * Debugger is active!
+2026-03-26 19:54:58,301 - INFO -  * Debugger PIN: 440-841-802
+2026-03-26 19:55:13,192 - INFO -  * Detected change in 'C:\\Seguridad\\flask_auth_app\\project\\auth.py', reloading
+2026-03-26 19:55:13,375 - INFO -  * Restarting with stat
+2026-03-26 19:55:15,022 - INFO - Inicio de la aplicación
+2026-03-26 19:55:15,257 - WARNING -  * Debugger is active!
+2026-03-26 19:55:15,262 - INFO -  * Debugger PIN: 440-841-802
+2026-03-26 19:55:30,057 - INFO -  * Detected change in 'C:\\Seguridad\\flask_auth_app\\project\\main.py', reloading
+2026-03-26 19:55:30,257 - INFO -  * Restarting with stat
+2026-03-26 19:55:31,938 - INFO - Inicio de la aplicación
+2026-03-26 19:55:32,076 - WARNING -  * Debugger is active!
+2026-03-26 19:55:32,082 - INFO -  * Debugger PIN: 440-841-802
+2026-03-26 19:55:34,517 - INFO -  * Detected change in 'C:\\Seguridad\\flask_auth_app\\project\\main.py', reloading
+2026-03-26 19:55:34,869 - INFO -  * Restarting with stat
+2026-03-26 19:55:36,831 - INFO - Inicio de la aplicación
+2026-03-26 19:55:36,970 - WARNING -  * Debugger is active!
+2026-03-26 19:55:36,974 - INFO -  * Debugger PIN: 440-841-802
+2026-03-26 19:58:23,758 - INFO - Inicio de la aplicación
+2026-03-26 19:58:23,927 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-26 19:58:23,927 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 19:58:23,930 - INFO -  * Restarting with stat
+2026-03-26 19:58:25,599 - INFO - Inicio de la aplicación
+2026-03-26 19:58:25,733 - WARNING -  * Debugger is active!
+2026-03-26 19:58:25,737 - INFO -  * Debugger PIN: 440-841-802
+2026-03-26 19:58:28,280 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:28] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 19:58:32,480 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:32] "GET / HTTP/1.1" 200 -
+2026-03-26 19:58:34,052 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:34] "GET / HTTP/1.1" 200 -
+2026-03-26 19:58:34,181 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:34] "GET / HTTP/1.1" 200 -
+2026-03-26 19:58:34,356 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:34] "GET / HTTP/1.1" 200 -
+2026-03-26 19:58:34,548 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:34] "GET / HTTP/1.1" 200 -
+2026-03-26 19:58:34,714 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:34] "GET / HTTP/1.1" 200 -
+2026-03-26 19:58:34,897 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:34] "GET / HTTP/1.1" 200 -
+2026-03-26 19:58:35,061 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:35] "GET / HTTP/1.1" 200 -
+2026-03-26 19:58:35,238 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:35] "GET / HTTP/1.1" 200 -
+2026-03-26 19:58:35,486 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:35] "GET / HTTP/1.1" 200 -
+2026-03-26 19:58:39,345 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:39] "GET /security/register HTTP/1.1" 200 -
+2026-03-26 19:58:41,846 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:41] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 19:58:57,346 - INFO - Login exitoso - ID: 4, Email: angel@email.com
+2026-03-26 19:58:57,349 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:57] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 19:58:57,365 - INFO - 127.0.0.1 - - [26/Mar/2026 19:58:57] "GET /profile HTTP/1.1" 200 -
+2026-03-26 19:59:06,956 - ERROR - Error en la aplicación: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 19:59:06,960 - INFO - 127.0.0.1 - - [26/Mar/2026 19:59:06] "[35m[1mGET /admin HTTP/1.1[0m" 500 -
+2026-03-26 19:59:15,007 - INFO - 127.0.0.1 - - [26/Mar/2026 19:59:15] "GET /profile HTTP/1.1" 200 -
+2026-03-26 19:59:17,360 - INFO - Logout - Usuario: angel@email.com
+2026-03-26 19:59:17,364 - INFO - 127.0.0.1 - - [26/Mar/2026 19:59:17] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-26 19:59:17,373 - INFO - 127.0.0.1 - - [26/Mar/2026 19:59:17] "GET / HTTP/1.1" 200 -
+2026-03-26 19:59:57,771 - INFO - 127.0.0.1 - - [26/Mar/2026 19:59:57] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 20:00:46,950 - INFO - Login exitoso - ID: 2, Email: admin@example.com
+2026-03-26 20:00:46,951 - INFO - 127.0.0.1 - - [26/Mar/2026 20:00:46] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 20:00:46,961 - INFO - 127.0.0.1 - - [26/Mar/2026 20:00:46] "GET /profile HTTP/1.1" 200 -
+2026-03-26 20:01:03,551 - ERROR - Error en la aplicación: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 20:01:03,553 - INFO - 127.0.0.1 - - [26/Mar/2026 20:01:03] "[35m[1mGET /admin HTTP/1.1[0m" 500 -
+2026-03-26 20:06:38,024 - INFO - Logout - Usuario: admin@example.com
+2026-03-26 20:06:38,026 - INFO - 127.0.0.1 - - [26/Mar/2026 20:06:38] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-26 20:06:38,036 - INFO - 127.0.0.1 - - [26/Mar/2026 20:06:38] "GET / HTTP/1.1" 200 -
+2026-03-26 20:06:45,190 - INFO - Inicio de la aplicación
+2026-03-26 20:06:45,432 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-26 20:06:45,432 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 20:06:45,436 - INFO -  * Restarting with stat
+2026-03-26 20:06:47,048 - INFO - Inicio de la aplicación
+2026-03-26 20:06:47,186 - WARNING -  * Debugger is active!
+2026-03-26 20:06:47,189 - INFO -  * Debugger PIN: 440-841-802
+2026-03-26 20:07:23,725 - INFO - 127.0.0.1 - - [26/Mar/2026 20:07:23] "GET / HTTP/1.1" 200 -
+2026-03-26 20:07:23,920 - INFO - 127.0.0.1 - - [26/Mar/2026 20:07:23] "GET / HTTP/1.1" 200 -
+2026-03-26 20:07:24,005 - INFO - 127.0.0.1 - - [26/Mar/2026 20:07:24] "GET / HTTP/1.1" 200 -
+2026-03-26 20:07:24,154 - INFO - 127.0.0.1 - - [26/Mar/2026 20:07:24] "GET / HTTP/1.1" 200 -
+2026-03-26 20:07:24,526 - INFO - 127.0.0.1 - - [26/Mar/2026 20:07:24] "GET / HTTP/1.1" 200 -
+2026-03-26 20:07:24,760 - INFO - 127.0.0.1 - - [26/Mar/2026 20:07:24] "GET / HTTP/1.1" 200 -
+2026-03-26 20:07:28,078 - INFO - 127.0.0.1 - - [26/Mar/2026 20:07:28] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 20:07:48,469 - INFO - Login exitoso - ID: 2, Email: admin@example.com
+2026-03-26 20:07:48,471 - INFO - 127.0.0.1 - - [26/Mar/2026 20:07:48] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 20:07:48,486 - INFO - 127.0.0.1 - - [26/Mar/2026 20:07:48] "GET /profile HTTP/1.1" 200 -
+2026-03-26 20:09:46,348 - INFO - Logout - Usuario: admin@example.com
+2026-03-26 20:09:46,353 - INFO - 127.0.0.1 - - [26/Mar/2026 20:09:46] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-26 20:09:46,363 - INFO - 127.0.0.1 - - [26/Mar/2026 20:09:46] "GET / HTTP/1.1" 200 -
+2026-03-26 20:09:47,762 - INFO - 127.0.0.1 - - [26/Mar/2026 20:09:47] "GET / HTTP/1.1" 200 -
+2026-03-26 20:09:47,944 - INFO - 127.0.0.1 - - [26/Mar/2026 20:09:47] "GET / HTTP/1.1" 200 -
+2026-03-26 20:09:48,108 - INFO - 127.0.0.1 - - [26/Mar/2026 20:09:48] "GET / HTTP/1.1" 200 -
+2026-03-26 20:09:48,261 - INFO - 127.0.0.1 - - [26/Mar/2026 20:09:48] "GET / HTTP/1.1" 200 -
+2026-03-26 20:09:48,455 - INFO - 127.0.0.1 - - [26/Mar/2026 20:09:48] "GET / HTTP/1.1" 200 -
+2026-03-26 20:09:50,734 - INFO - 127.0.0.1 - - [26/Mar/2026 20:09:50] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 20:09:59,555 - INFO - Login exitoso - ID: 2, Email: admin@example.com
+2026-03-26 20:09:59,557 - INFO - 127.0.0.1 - - [26/Mar/2026 20:09:59] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 20:09:59,573 - INFO - 127.0.0.1 - - [26/Mar/2026 20:09:59] "GET /profile HTTP/1.1" 200 -
+2026-03-26 20:10:03,163 - INFO - Logout - Usuario: admin@example.com
+2026-03-26 20:10:03,169 - INFO - 127.0.0.1 - - [26/Mar/2026 20:10:03] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-26 20:10:03,184 - INFO - 127.0.0.1 - - [26/Mar/2026 20:10:03] "GET / HTTP/1.1" 200 -
+2026-03-26 20:10:05,573 - INFO - 127.0.0.1 - - [26/Mar/2026 20:10:05] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 20:10:19,482 - INFO - Login exitoso - ID: 3, Email: Gilberto@gmail.com
+2026-03-26 20:10:19,485 - INFO - 127.0.0.1 - - [26/Mar/2026 20:10:19] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 20:10:19,494 - INFO - 127.0.0.1 - - [26/Mar/2026 20:10:19] "GET /profile HTTP/1.1" 200 -
+2026-03-26 20:10:23,053 - INFO - Logout - Usuario: Gilberto@gmail.com
+2026-03-26 20:10:23,058 - INFO - 127.0.0.1 - - [26/Mar/2026 20:10:23] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-26 20:10:23,067 - INFO - 127.0.0.1 - - [26/Mar/2026 20:10:23] "GET / HTTP/1.1" 200 -
+2026-03-26 20:10:25,019 - INFO - 127.0.0.1 - - [26/Mar/2026 20:10:25] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 20:10:35,348 - WARNING - Login fallido - Usuario no existe: ejemplo@gamai.com
+2026-03-26 20:10:35,351 - INFO - 127.0.0.1 - - [26/Mar/2026 20:10:35] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 20:10:35,363 - INFO - 127.0.0.1 - - [26/Mar/2026 20:10:35] "GET /security/login HTTP/1.1" 200 -
